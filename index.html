@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NexaScale Studio — Digital strategy, web engineering, and brand design for growing businesses.">
+  <title>NexaScale Studio | Digital Strategy & Web Engineering</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header & Responsive Navigation -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo" aria-label="NexaScale Studio Home">
+        <span class="brand-mark">N</span>
+        <span>NexaScale</span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links" id="primary-nav">
+          <li><a href="index.html" class="nav-link active" aria-current="page">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="faq.html" class="nav-link">FAQ</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle dark/light theme">
+          <span aria-hidden="true">🌙</span>
+        </button>
+        <a href="contact.html" class="btn btn-primary btn-sm nav-cta-desktop">Get a Quote</a>
+        <button class="mobile-menu-btn" id="mobile-menu-btn" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-nav">
+          <span aria-hidden="true">☰</span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div class="mobile-nav-backdrop" id="mobile-nav-backdrop"></div>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="hero-badge">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            Trusted by 120+ Growth-Stage Businesses
+          </span>
+          <h1>We Build Digital Products That <span class="gradient-text">Scale Your Revenue</span></h1>
+          <p>NexaScale Studio partners with ambitious founders and teams to design high-converting websites, resilient web applications, and data-driven growth engines.</p>
+          <div class="hero-cta">
+            <a href="contact.html" class="btn btn-primary">Start Your Project</a>
+            <a href="services.html" class="btn btn-secondary">Explore Services</a>
+          </div>
+          <div class="hero-trust">
+            <span>✓ 98% Client Retention</span>
+            <span>✓ 2-Week Sprint Delivery</span>
+            <span>✓ Dedicated Engineering Pod</span>
+          </div>
+        </div>
+
+        <!-- Interactive-style Dashboard Preview Card -->
+        <aside class="hero-visual" aria-label="Client Performance Snapshot">
+          <div class="visual-header">
+            <div class="window-dots" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+            <span style="font-size: 0.85rem; font-weight: 600; color: var(--text-muted);">Live Client Impact</span>
+          </div>
+          <div class="metric-cards">
+            <div class="metric-box">
+              <div class="label">Conversion Lift</div>
+              <div class="value">+42.8%</div>
+              <div class="trend">↑ Above industry avg</div>
+            </div>
+            <div class="metric-box">
+              <div class="label">Page Load Speed</div>
+              <div class="value">0.8s</div>
+              <div class="trend">99 Core Web Vitals</div>
+            </div>
+          </div>
+          <div class="progress-card">
+            <div class="progress-row">
+              <span>Q4 Launch Readiness</span>
+              <span>88%</span>
+            </div>
+            <div class="progress-track">
+              <div class="progress-fill"></div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Featured Services -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">What We Do</span>
+          <h2>End-to-End Digital Capabilities</h2>
+          <p>From initial brand positioning to full-stack deployment, we deliver cohesive digital experiences built for speed and conversion.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <div class="icon-box" aria-hidden="true">⚡</div>
+            <h3>Web Engineering</h3>
+            <p>Fast, accessible, SEO-ready websites and custom web applications engineered with modern HTML5, CSS3, and JavaScript.</p>
+            <a href="services.html" class="card-link">View engineering →</a>
+          </article>
+
+          <article class="card">
+            <div class="icon-box" aria-hidden="true">🎨</div>
+            <h3>UI/UX & Brand Design</h3>
+            <p>Human-centered interfaces, design systems, and visual identities that build immediate trust with your target customers.</p>
+            <a href="services.html" class="card-link">View design →</a>
+          </article>
+
+          <article class="card">
+            <div class="icon-box" aria-hidden="true">📈</div>
+            <h3>Growth & Optimization</h3>
+            <p>Technical SEO, conversion rate optimization, and analytics instrumentation to turn traffic into qualified leads.</p>
+            <a href="services.html" class="card-link">View growth →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Animated Stats Strip -->
+    <section class="stats-strip" aria-label="Company Metrics">
+      <div class="container stats-grid">
+        <div class="stat-item">
+          <div class="stat-number" data-target="140" data-suffix="+">0+</div>
+          <div class="stat-label">Projects Shipped</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" data-target="98" data-suffix="%">0%</div>
+          <div class="stat-label">Client Satisfaction</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" data-target="12" data-suffix="+">0+</div>
+          <div class="stat-label">Industries Served</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" data-target="24" data-suffix="/7">0/7</div>
+          <div class="stat-label">Monitoring & Support</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Testimonials Carousel -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Client Stories</span>
+          <h2>Loved by Modern Teams</h2>
+          <p>See how businesses across SaaS, retail, and consulting accelerate growth with NexaScale Studio.</p>
+        </div>
+
+        <div class="testimonial-wrapper">
+          <article class="testimonial-card" aria-live="polite">
+            <p class="testimonial-quote" id="testimonial-quote">
+              "NexaScale rebuilt our entire marketing site in three weeks. Our demo requests jumped by 54% in the very first month after launch."
+            </p>
+            <div class="testimonial-author" id="testimonial-author">Priya Sharma</div>
+            <div class="testimonial-role" id="testimonial-role">VP of Marketing, CloudPulse</div>
+          </article>
+
+          <div class="carousel-controls">
+            <button class="carousel-btn" id="prev-testimonial" type="button" aria-label="Previous testimonial">←</button>
+            <div class="carousel-dots" id="testimonial-dots" role="tablist" aria-label="Select testimonial">
+              <button class="carousel-dot active" type="button" data-index="0" aria-label="Testimonial 1"></button>
+              <button class="carousel-dot" type="button" data-index="1" aria-label="Testimonial 2"></button>
+              <button class="carousel-dot" type="button" data-index="2" aria-label="Testimonial 3"></button>
+            </div>
+            <button class="carousel-btn" id="next-testimonial" type="button" aria-label="Next testimonial">→</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call to Action Banner -->
+    <section class="section-sm">
+      <div class="container">
+        <div class="cta-banner">
+          <div>
+            <h2>Ready to elevate your digital presence?</h2>
+            <p>Book a free 30-minute discovery call and receive a tailored roadmap & estimate within 24 hours.</p>
+          </div>
+          <a href="contact.html" class="btn btn-outline-light">Book Free Consultation</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="index.html" class="brand-logo" style="margin-bottom: 14px;">
+            <span class="brand-mark">N</span>
+            <span>NexaScale</span>
+          </a>
+          <p style="color: var(--text-secondary); font-size: 0.93rem;">
+            A modern digital consultancy helping businesses design, build, and scale high-performing web experiences.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul class="footer-links">
+            <li><a href="services.html">Web Engineering</a></li>
+            <li><a href="services.html">UI/UX Design</a></li>
+            <li><a href="services.html">Brand Strategy</a></li>
+            <li><a href="services.html">Growth & SEO</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Get in Touch</h4>
+          <ul class="footer-links">
+            <li>hello@nexascale.studio</li>
+            <li>+91 80 4123 8900</li>
+            <li>Bengaluru, India</li>
+            <li><a href="contact.html" style="color: var(--brand-primary); font-weight: 600;">Send a Message →</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="current-year">2026</span> NexaScale Studio. All rights reserved.</p>
+        <p>Built with HTML5, CSS3 &amp; JavaScript</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="back-to-top" type="button" aria-label="Back to top">↑</button>
+  <script src="js/main.js"></script>
+</body>
+</html>

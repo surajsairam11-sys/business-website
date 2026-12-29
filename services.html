@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore NexaScale Studio services: web engineering, UI/UX design, brand systems, and growth optimization.">
+  <title>Services | NexaScale Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo" aria-label="NexaScale Studio Home">
+        <span class="brand-mark">N</span>
+        <span>NexaScale</span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links" id="primary-nav">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="services.html" class="nav-link active" aria-current="page">Services</a></li>
+          <li><a href="faq.html" class="nav-link">FAQ</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle dark/light theme">
+          <span aria-hidden="true">🌙</span>
+        </button>
+        <a href="contact.html" class="btn btn-primary btn-sm nav-cta-desktop">Get a Quote</a>
+        <button class="mobile-menu-btn" id="mobile-menu-btn" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-nav">
+          <span aria-hidden="true">☰</span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div class="mobile-nav-backdrop" id="mobile-nav-backdrop"></div>
+
+  <main id="main-content">
+    <section class="page-banner">
+      <div class="container">
+        <span class="section-tag">Our Services</span>
+        <h1>Tailored Solutions for Every Growth Stage</h1>
+        <p>Filter our capabilities by discipline or use the interactive estimator below to scope your project.</p>
+      </div>
+    </section>
+
+    <!-- Filterable Services Catalog -->
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar" role="group" aria-label="Filter services by category">
+          <button class="filter-btn active" type="button" data-filter="all">All Services</button>
+          <button class="filter-btn" type="button" data-filter="engineering">Engineering</button>
+          <button class="filter-btn" type="button" data-filter="design">Design</button>
+          <button class="filter-btn" type="button" data-filter="growth">Growth</button>
+        </div>
+
+        <div class="grid-3" id="services-grid">
+          <article class="card service-card" data-category="engineering">
+            <div class="icon-box" aria-hidden="true">💻</div>
+            <h3>Custom Business Websites</h3>
+            <p>Responsive, multi-page websites engineered for speed, accessibility, and search visibility.</p>
+            <div class="service-price">Starting at $1,800</div>
+            <ul class="service-features">
+              <li>Semantic HTML5 &amp; Modern CSS3</li>
+              <li>Mobile-first responsive layouts</li>
+              <li>95+ Lighthouse performance score</li>
+            </ul>
+          </article>
+
+          <article class="card service-card" data-category="engineering">
+            <div class="icon-box" aria-hidden="true">⚙️</div>
+            <h3>Web App Development</h3>
+            <p>Interactive dashboards, client portals, and API-integrated JavaScript applications.</p>
+            <div class="service-price">Starting at $4,500</div>
+            <ul class="service-features">
+              <li>Modular component architecture</li>
+              <li>Authentication &amp; REST/GraphQL APIs</li>
+              <li>Automated testing &amp; CI/CD</li>
+            </ul>
+          </article>
+
+          <article class="card service-card" data-category="design">
+            <div class="icon-box" aria-hidden="true">🎨</div>
+            <h3>UI/UX Product Design</h3>
+            <p>User research, wireframes, interactive prototypes, and high-craft visual interfaces.</p>
+            <div class="service-price">Starting at $2,200</div>
+            <ul class="service-features">
+              <li>Interactive Figma prototypes</li>
+              <li>Usability testing &amp; user flows</li>
+              <li>WCAG AA contrast compliance</li>
+            </ul>
+          </article>
+
+          <article class="card service-card" data-category="design">
+            <div class="icon-box" aria-hidden="true">✨</div>
+            <h3>Brand Identity &amp; Systems</h3>
+            <p>Cohesive typography, color palettes, and reusable UI component libraries for scaling teams.</p>
+            <div class="service-price">Starting at $1,500</div>
+            <ul class="service-features">
+              <li>Logo &amp; visual guidelines</li>
+              <li>Design tokens &amp; CSS variables</li>
+              <li>Marketing collateral templates</li>
+            </ul>
+          </article>
+
+          <article class="card service-card" data-category="growth">
+            <div class="icon-box" aria-hidden="true">🔍</div>
+            <h3>Technical SEO &amp; Speed</h3>
+            <p>Structured metadata, Core Web Vitals optimization, and clean information architecture.</p>
+            <div class="service-price">Starting at $950</div>
+            <ul class="service-features">
+              <li>Core Web Vitals audit &amp; fixes</li>
+              <li>Schema markup &amp; sitemaps</li>
+              <li>Monthly ranking &amp; traffic reports</li>
+            </ul>
+          </article>
+
+          <article class="card service-card" data-category="growth">
+            <div class="icon-box" aria-hidden="true">📊</div>
+            <h3>Conversion Optimization</h3>
+            <p>Landing page experiments, funnel analytics, and copy refinements that boost lead capture.</p>
+            <div class="service-price">Starting at $1,200</div>
+            <ul class="service-features">
+              <li>Heatmap &amp; funnel diagnostics</li>
+              <li>A/B headline &amp; CTA testing</li>
+              <li>CRM &amp; form integration</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Project Scope Estimator -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Interactive Tool</span>
+          <h2>Instant Project Estimator</h2>
+          <p>Select your project parameters to get a transparent ballpark investment and delivery timeline.</p>
+        </div>
+
+        <div class="estimator-box">
+          <form id="project-estimator">
+            <div class="form-group">
+              <label for="est-type">Project Type</label>
+              <select id="est-type" class="form-control">
+                <option value="1800" data-weeks="2">Multi-Page Business Website ($1,800 base)</option>
+                <option value="3200" data-weeks="4">E-Commerce / Booking Platform ($3,200 base)</option>
+                <option value="4500" data-weeks="6">Custom Web Application ($4,500 base)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="est-pages">Number of Pages / Views: <strong id="est-pages-val">5</strong></label>
+              <input type="range" id="est-pages" min="3" max="15" value="5" style="width: 100%; accent-color: var(--brand-primary);">
+            </div>
+
+            <div class="form-group" style="margin-bottom: 0;">
+              <label style="margin-bottom: 10px;">Optional Add-Ons</label>
+              <div style="display: flex; flex-direction: column; gap: 10px;">
+                <label class="checkbox-group">
+                  <input type="checkbox" class="est-addon" value="700" data-weeks="1">
+                  <span>Custom Brand &amp; UI Design System (+$700)</span>
+                </label>
+                <label class="checkbox-group">
+                  <input type="checkbox" class="est-addon" value="500" data-weeks="1">
+                  <span>Technical SEO &amp; Analytics Setup (+$500)</span>
+                </label>
+                <label class="checkbox-group">
+                  <input type="checkbox" class="est-addon" value="600" data-weeks="0">
+                  <span>Priority 2-Week Express Delivery (+$600)</span>
+                </label>
+              </div>
+            </div>
+          </form>
+
+          <div class="estimator-summary" aria-live="polite">
+            <span class="section-tag">Estimated Investment</span>
+            <div class="estimate-amount" id="estimate-total">$2,200</div>
+            <p style="color: var(--text-secondary); margin-bottom: 20px;">
+              Estimated Timeline: <strong id="estimate-timeline">2–3 weeks</strong>
+            </p>
+            <a href="contact.html" class="btn btn-primary" style="width: 100%;">Lock In This Scope</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="index.html" class="brand-logo" style="margin-bottom: 14px;">
+            <span class="brand-mark">N</span>
+            <span>NexaScale</span>
+          </a>
+          <p style="color: var(--text-secondary); font-size: 0.93rem;">
+            A modern digital consultancy helping businesses design, build, and scale high-performing web experiences.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul class="footer-links">
+            <li><a href="services.html">Web Engineering</a></li>
+            <li><a href="services.html">UI/UX Design</a></li>
+            <li><a href="services.html">Brand Strategy</a></li>
+            <li><a href="services.html">Growth &amp; SEO</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Get in Touch</h4>
+          <ul class="footer-links">
+            <li>hello@nexascale.studio</li>
+            <li>+91 80 4123 8900</li>
+            <li>Bengaluru, India</li>
+            <li><a href="contact.html" style="color: var(--brand-primary); font-weight: 600;">Send a Message →</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="current-year">2026</span> NexaScale Studio. All rights reserved.</p>
+        <p>Built with HTML5, CSS3 &amp; JavaScript</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="back-to-top" type="button" aria-label="Back to top">↑</button>
+  <script src="js/main.js"></script>
+</body>
+</html>

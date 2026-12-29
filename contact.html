@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact NexaScale Studio to request a quote, schedule a discovery call, or ask a question.">
+  <title>Contact Us | NexaScale Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo" aria-label="NexaScale Studio Home">
+        <span class="brand-mark">N</span>
+        <span>NexaScale</span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links" id="primary-nav">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="faq.html" class="nav-link">FAQ</a></li>
+          <li><a href="contact.html" class="nav-link active" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle dark/light theme">
+          <span aria-hidden="true">🌙</span>
+        </button>
+        <a href="contact.html" class="btn btn-primary btn-sm nav-cta-desktop">Get a Quote</a>
+        <button class="mobile-menu-btn" id="mobile-menu-btn" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-nav">
+          <span aria-hidden="true">☰</span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div class="mobile-nav-backdrop" id="mobile-nav-backdrop"></div>
+
+  <main id="main-content">
+    <section class="page-banner">
+      <div class="container">
+        <span class="section-tag">Contact Us</span>
+        <h1>Let's Build Something Remarkable</h1>
+        <p>Share your project goals below and we'll send back a tailored plan and estimate within 24 hours.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-grid">
+        <!-- Contact Information -->
+        <div>
+          <h2 style="font-size: 1.8rem; margin-bottom: 12px;">Direct Channels</h2>
+          <p style="color: var(--text-secondary);">Prefer email or a quick call? Reach our Bengaluru studio during business hours (Mon–Fri, 9:30 AM – 6:30 PM IST).</p>
+
+          <div class="contact-info-list">
+            <div class="contact-info-item">
+              <div class="icon-box" style="margin-bottom: 0; flex-shrink: 0;" aria-hidden="true">✉️</div>
+              <div>
+                <h3 style="font-size: 1.05rem; margin-bottom: 4px;">Email Us</h3>
+                <p style="color: var(--text-secondary); font-size: 0.93rem;">hello@nexascale.studio</p>
+              </div>
+            </div>
+
+            <div class="contact-info-item">
+              <div class="icon-box" style="margin-bottom: 0; flex-shrink: 0;" aria-hidden="true">📞</div>
+              <div>
+                <h3 style="font-size: 1.05rem; margin-bottom: 4px;">Phone</h3>
+                <p style="color: var(--text-secondary); font-size: 0.93rem;">+91 80 4123 8900</p>
+              </div>
+            </div>
+
+            <div class="contact-info-item">
+              <div class="icon-box" style="margin-bottom: 0; flex-shrink: 0;" aria-hidden="true">📍</div>
+              <div>
+                <h3 style="font-size: 1.05rem; margin-bottom: 4px;">Studio Location</h3>
+                <p style="color: var(--text-secondary); font-size: 0.93rem;">Indiranagar 100ft Road, Bengaluru 560038, India</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Functional Contact Form -->
+        <div class="contact-form-card">
+          <form id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="full-name">Full Name *</label>
+                <input type="text" id="full-name" name="fullName" class="form-control" placeholder="e.g., Ananya Nair" required>
+                <div class="error-text" id="error-full-name" aria-live="polite"></div>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Work Email *</label>
+                <input type="email" id="email" name="email" class="form-control" placeholder="you@company.com" required>
+                <div class="error-text" id="error-email" aria-live="polite"></div>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="service-interest">Service Needed *</label>
+                <select id="service-interest" name="service" class="form-control" required>
+                  <option value="">Select a service...</option>
+                  <option value="Custom Business Website">Custom Business Website</option>
+                  <option value="Web App Development">Web App Development</option>
+                  <option value="UI/UX Product Design">UI/UX Product Design</option>
+                  <option value="Growth & Technical SEO">Growth &amp; Technical SEO</option>
+                </select>
+                <div class="error-text" id="error-service" aria-live="polite"></div>
+              </div>
+
+              <div class="form-group">
+                <label for="budget">Estimated Budget</label>
+                <select id="budget" name="budget" class="form-control">
+                  <option value="Under $2,000">Under $2,000</option>
+                  <option value="$2,000 – $5,000" selected>$2,000 – $5,000</option>
+                  <option value="$5,000 – $10,000">$5,000 – $10,000</option>
+                  <option value="$10,000+">$10,000+</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <div style="display: flex; justify-content: space-between; align-items: baseline;">
+                <label for="message">Project Details *</label>
+                <span id="char-count" style="font-size: 0.8rem; color: var(--text-muted);">0 / 500</span>
+              </div>
+              <textarea id="message" name="message" rows="5" maxlength="500" class="form-control" placeholder="Tell us about your business, goals, and target launch date..." required></textarea>
+              <div class="error-text" id="error-message" aria-live="polite"></div>
+            </div>
+
+            <div class="form-group">
+              <label class="checkbox-group">
+                <input type="checkbox" id="consent" name="consent" required>
+                <span>I agree to receive a response regarding my inquiry. We never share your data. *</span>
+              </label>
+              <div class="error-text" id="error-consent" aria-live="polite"></div>
+            </div>
+
+            <button type="submit" id="submit-btn" class="btn btn-primary" style="width: 100%;">
+              Send Message
+            </button>
+          </form>
+
+          <!-- Confirmation State -->
+          <div class="form-success-box" id="form-success" role="status" aria-live="polite">
+            <div style="font-size: 2.2rem; margin-bottom: 10px;" aria-hidden="true">✅</div>
+            <h3 style="margin-bottom: 8px;">Inquiry Received!</h3>
+            <p id="success-summary" style="color: var(--text-secondary); margin-bottom: 20px;"></p>
+            <button type="button" id="reset-form-btn" class="btn btn-secondary btn-sm">Send Another Message</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="index.html" class="brand-logo" style="margin-bottom: 14px;">
+            <span class="brand-mark">N</span>
+            <span>NexaScale</span>
+          </a>
+          <p style="color: var(--text-secondary); font-size: 0.93rem;">
+            A modern digital consultancy helping businesses design, build, and scale high-performing web experiences.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul class="footer-links">
+            <li><a href="services.html">Web Engineering</a></li>
+            <li><a href="services.html">UI/UX Design</a></li>
+            <li><a href="services.html">Brand Strategy</a></li>
+            <li><a href="services.html">Growth &amp; SEO</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Get in Touch</h4>
+          <ul class="footer-links">
+            <li>hello@nexascale.studio</li>
+            <li>+91 80 4123 8900</li>
+            <li>Bengaluru, India</li>
+            <li><a href="contact.html" style="color: var(--brand-primary); font-weight: 600;">Send a Message →</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="current-year">2026</span> NexaScale Studio. All rights reserved.</p>
+        <p>Built with HTML5, CSS3 &amp; JavaScript</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="back-to-top" type="button" aria-label="Back to top">↑</button>
+  <script src="js/main.js"></script>
+</body>
+</html>
